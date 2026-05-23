@@ -1,0 +1,61 @@
+name: PruneKit Codebase Cleanup
+description: >-
+  PruneKit — AI-powered repo cleanup using the Cursor SDK (Composer 2.5).
+  Audits dead code, unused files, and redundant docs; maps correlated
+  documentation; optionally merges docs and removes verified cruft.
+  Outputs reports under .cleanup/.
+author: chiku524
+
+branding:
+  icon: broom
+  color: purple
+
+inputs:
+  cursor-api-key:
+    description: >-
+      Cursor API key from https://cursor.com/dashboard/integrations.
+      Store as a repository or organization secret named CURSOR_API_KEY.
+    required: true
+  mode:
+    description: 'dry-run (audit and plan only) or apply (execute cleanup)'
+    required: false
+    default: dry-run
+  docs-only:
+    description: 'If true, audit and merge documentation only'
+    required: false
+    default: 'false'
+  code-only:
+    description: 'If true, cleanup code and files only (skip doc merges)'
+    required: false
+    default: 'false'
+  exclude:
+    description: 'Comma-separated path prefixes to never delete or merge'
+    required: false
+    default: ''
+  working-directory:
+    description: 'Repository path to clean (default: GitHub workspace root)'
+    required: false
+    default: ''
+
+runs:
+  using: composite
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+
+    - name: Install Cursor SDK
+      shell: bash
+      run: pip install 'cursor-sdk>=0.1.5'
+
+    - name: Run PruneKit codebase cleanup
+      shell: bash
+      env:
+        CURSOR_API_KEY: ${{ inputs.cursor-api-key }}
+        CLEANUP_MODE: ${{ inputs.mode }}
+        CLEANUP_DOCS_ONLY: ${{ inputs.docs-only }}
+        CLEANUP_CODE_ONLY: ${{ inputs.code-only }}
+        CLEANUP_EXCLUDE: ${{ inputs.exclude }}
+        CLEANUP_WORKING_DIRECTORY: ${{ inputs.working-directory }}
+      run: bash "${{ github.action_path }}/run.sh"
