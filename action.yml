@@ -1,13 +1,9 @@
 name: PruneKit Codebase Cleanup
-description: >-
-  PruneKit — AI-powered repo cleanup using the Cursor SDK (Composer 2.5).
-  Audits dead code, unused files, and redundant docs; maps correlated
-  documentation; optionally merges docs and removes verified cruft.
-  Outputs reports under .cleanup/.
+description: 'AI repo cleanup with Cursor SDK: audit dead code, merge redundant docs, optional apply. Reports in .cleanup/.'
 author: chiku524
 
 branding:
-  icon: broom
+  icon: scissors
   color: purple
 
 inputs:
