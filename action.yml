@@ -1,6 +1,6 @@
 name: PruneKit Codebase Cleanup
 description: 'AI repo cleanup with Cursor SDK: audit dead code, merge redundant docs, optional apply. Reports in .cleanup/.'
-author: chiku524
+author: nico-builds
 
 branding:
   icon: scissors

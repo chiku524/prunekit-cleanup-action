@@ -6,7 +6,7 @@
 
 Prune dead code, unused files, and redundant documentation. Map correlated docs. Optionally apply verified cleanups. Reports land in `.cleanup/`.
 
-Part of the [PruneKit](https://github.com/chiku524/prunekit-app) product family.
+Part of the [PruneKit](https://github.com/nico-builds/prunekit-app) product family.
 
 ## What it does
 
@@ -44,7 +44,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: PruneKit codebase cleanup (dry run)
-        uses: chiku524/prunekit-cleanup-action@v1
+        uses: nico-builds/prunekit-cleanup-action@v1
         with:
           cursor-api-key: ${{ secrets.CURSOR_API_KEY }}
           mode: dry-run
@@ -69,7 +69,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: chiku524/prunekit-cleanup-action@v1
+      - uses: nico-builds/prunekit-cleanup-action@v1
         with:
           cursor-api-key: ${{ secrets.CURSOR_API_KEY }}
           mode: ${{ inputs.mode }}

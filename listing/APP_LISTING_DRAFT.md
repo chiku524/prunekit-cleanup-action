@@ -26,7 +26,7 @@ When installed on a repository, PruneKit:
 1. **Comments on pull requests** with cleanup audit highlights
 2. **Maps documentation** — overlapping markdown, merge candidates
 3. **Schedules weekly hygiene** (Pro) — opens reviewable cleanup PRs
-4. **Integrates with Actions** — uses `chiku524/prunekit-cleanup-action`
+4. **Integrates with Actions** — uses `nico-builds/prunekit-cleanup-action`
 
 Built on the **Cursor SDK** (Composer 2.5). Your code stays on GitHub.
 
@@ -58,11 +58,11 @@ Built on the **Cursor SDK** (Composer 2.5). Your code stays on GitHub.
 
 > Prune dead code, merge redundant docs, and open hygiene PRs on GitHub. Powered by Cursor Composer. Free audits; Pro adds schedules and auto-PRs.
 
-**Support URL:** `https://github.com/chiku524/prunekit-app/issues`
+**Support URL:** `https://github.com/nico-builds/prunekit-app/issues`
 
-**Privacy policy:** `https://github.com/chiku524/prunekit-app/blob/main/docs/PRIVACY_POLICY.md`
+**Privacy policy:** `https://github.com/nico-builds/prunekit-app/blob/main/docs/PRIVACY_POLICY.md`
 
-**Homepage:** `https://github.com/chiku524/prunekit-app`
+**Homepage:** `https://github.com/nico-builds/prunekit-app`
 
 Draft listing: https://github.com/marketplace/new
 

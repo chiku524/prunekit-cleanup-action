@@ -4,7 +4,7 @@ Publish **`prunekit-cleanup-action`** to [GitHub Marketplace](https://github.com
 
 ## Repository
 
-- **Remote:** `https://github.com/chiku524/prunekit-cleanup-action`
+- **Remote:** `https://github.com/nico-builds/prunekit-cleanup-action`
 - **Rules:** Public, single `action.yml` at root, **no** `.github/workflows/`
 
 ## Steps
@@ -17,7 +17,7 @@ git init
 git add .
 git commit -m "feat: initial PruneKit cleanup action for Marketplace"
 git branch -M main
-git remote add origin https://github.com/chiku524/prunekit-cleanup-action.git
+git remote add origin https://github.com/nico-builds/prunekit-cleanup-action.git
 git push -u origin main
 ```
 
@@ -41,7 +41,7 @@ git push -u origin main
 After v1.0.0, users pin:
 
 ```yaml
-uses: chiku524/prunekit-cleanup-action@v1
+uses: nico-builds/prunekit-cleanup-action@v1
 ```
 
 Create branch or tag `v1` pointing at v1.0.0 for semver major pinning.

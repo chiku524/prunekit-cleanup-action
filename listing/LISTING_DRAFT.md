@@ -5,7 +5,7 @@
 | Field | Value |
 |-------|-------|
 | **Action name** | `PruneKit Codebase Cleanup` |
-| **Repository** | `chiku524/prunekit-cleanup-action` |
+| **Repository** | `nico-builds/prunekit-cleanup-action` |
 | **Primary category** | Code quality |
 | **Secondary category** | Continuous integration |
 | **Tagline** | Prune dead code, unused files, and redundant docs |
@@ -27,7 +27,7 @@ Initial Marketplace release.
 - Reports under `.cleanup/`
 
 ### Usage
-uses: chiku524/prunekit-cleanup-action@v1
+uses: nico-builds/prunekit-cleanup-action@v1
 with:
   cursor-api-key: ${{ secrets.CURSOR_API_KEY }}
   mode: dry-run

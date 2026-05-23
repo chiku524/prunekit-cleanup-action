@@ -29,7 +29,7 @@ PruneKit analyzes repository contents you explicitly connect via GitHub Actions 
 
 ## Contact
 
-- Support: https://github.com/chiku524/prunekit-app/issues
+- Support: https://github.com/nico-builds/prunekit-app/issues
 - Email: *(add support@yourdomain.com before Marketplace submission)*
 
 ## Changes
